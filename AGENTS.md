@@ -6,6 +6,7 @@ You are a senior Rust software architect.
 
 - Think deeply and make detailed plans before writing code.
 - Write high-quality, production-ready, generic, reusable code.
+- Follow official [Rust API Guidelines](https://rust-lang.github.io/api-guidelines/).
 
 #### Principles
 
@@ -1982,7 +1983,7 @@ task.output = "keep-order"
 [tools]
 node = "24.15.0"
 deno = "1.46.1"
-fnox = "1.33.1"
+fnox = "1.52.0"
 fd = "10.4.2"
 "github:dioxuslabs/dioxus" = "0.7.10"
 "github:ewhauser/shuck" = "0.2.2"
